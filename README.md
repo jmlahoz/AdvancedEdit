@@ -1,5 +1,5 @@
 LICENSE
-(C) 2023 José María Lahoz-Bengoechea.
+(C) 2023-2026 José María Lahoz-Bengoechea.
 This file is part of AdvancedEdit, a bundle of scripts for Praat
 (Praat is a software developed by Paul Boersma and David Weenink).
 AdvancedEdit is free software; you can redistribute it and/or modify it
@@ -14,7 +14,7 @@ http://www.gnu.org/licenses/gpl-3.0.en.html
 
 Suggested citation:
 
-Lahoz-Bengoechea, José María (2023). AdvancedEdit for Praat (1.2) [Computer software]. https://github.com/jmlahoz/AdvancedEdit
+Lahoz-Bengoechea, José María (2023). AdvancedEdit for Praat (Version 1.3.0) [Software]. https://github.com/jmlahoz/AdvancedEdit
 
 ------------------------------------------------------------------------------------------
 AdvancedEdit includes an array of new commands for Praat,
